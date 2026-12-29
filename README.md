@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyasn1 للغة APL
 
 ترميز ASN.1. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyasn1`.
